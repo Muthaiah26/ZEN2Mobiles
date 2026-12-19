@@ -1,0 +1,66 @@
+/**
+ * ZEN² Mobiles — Online Computer & e-Sevai Services Data
+ */
+
+export const ONLINE_SERVICES = [
+  {
+    id: 'pan-card',
+    title: 'PAN Card Services',
+    subtitle: 'New Apply • Correction • Reprint',
+    badge: 'NSDL / UTI',
+    color: 'from-cyan-400 to-blue-600',
+    items: ['New PAN Application', 'Name / DOB / Photo Correction', 'Lost PAN Reprint & e-PAN', 'PAN – Aadhaar Linking'],
+    docs: 'Aadhaar Card + 2 Photos',
+    whatsappMsg: 'Hi ZEN² Mobiles, I want to apply / update my PAN Card.',
+  },
+  {
+    id: 'aadhaar-service',
+    title: 'Aadhaar Online & PVC',
+    subtitle: 'Download • Address • PVC Print',
+    badge: 'UIDAI Desk',
+    color: 'from-violet-500 to-purple-600',
+    items: ['e-Aadhaar Download & Print', 'Address Update Assistance', 'PVC Smart Card Print', 'Mobile Link Status Check'],
+    docs: 'Aadhaar No. / Address Proof',
+    whatsappMsg: 'Hi ZEN² Mobiles, I need Aadhaar download / address update / PVC card.',
+  },
+  {
+    id: 'pf-epfo',
+    title: 'PF Claim & EPFO',
+    subtitle: 'Withdrawal • UAN • KYC',
+    badge: 'EPFO Portal',
+    color: 'from-lime-400 to-emerald-600',
+    items: ['PF Full / Advance Claim', 'UAN Activation & Password', 'Bank / PAN / Aadhaar KYC', 'e-Nomination & Passbook'],
+    docs: 'UAN + Aadhaar + Bank Passbook',
+    whatsappMsg: 'Hi ZEN² Mobiles, I need help with PF Claim / UAN / EPFO KYC.',
+  },
+  {
+    id: 'passport-voter',
+    title: 'Passport & Voter ID',
+    subtitle: 'Fresh • Renewal • Correction',
+    badge: 'Govt Portal',
+    color: 'from-sky-400 to-indigo-600',
+    items: ['Passport Fresh / Renewal Slot', 'New Voter ID Registration', 'Voter Address / EPIC Download', 'Police Clearance / PCC Form'],
+    docs: 'Aadhaar + Birth / Address Proof',
+    whatsappMsg: 'Hi ZEN² Mobiles, I want to apply for Passport / Voter ID.',
+  },
+  {
+    id: 'esevai-certs',
+    title: 'TN e-Sevai & Smart Card',
+    subtitle: 'Certificates • Ration Card',
+    badge: 'e-Sevai',
+    color: 'from-fuchsia-500 to-rose-500',
+    items: ['Income & Community Certificate', 'Nativity / First Graduate Cert', 'Ration Smart Card Member Add', 'Patta / Chitta / EC Print'],
+    docs: 'Aadhaar + Smart Card + Photo',
+    whatsappMsg: 'Hi ZEN² Mobiles, I need a TN e-Sevai certificate / Ration card service.',
+  },
+  {
+    id: 'forms-resume',
+    title: 'Online Forms & Resume',
+    subtitle: 'Exams • Jobs • Scholarships',
+    badge: 'Computer Desk',
+    color: 'from-amber-400 to-orange-600',
+    items: ['TNPSC / SSC / College Forms', 'Professional Resume Typing', 'Photo Resize & PDF Merge', 'Email & Document Upload'],
+    docs: 'Certificates & Soft Copy',
+    whatsappMsg: 'Hi ZEN² Mobiles, I need help filling an online form / creating a resume.',
+  },
+];

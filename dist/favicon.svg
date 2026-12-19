@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="zenGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="60%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#A3E635" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0A0F1F" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#zenGrad)" stroke-width="2.5" stroke-opacity="0.85" />
+  <path d="M16 21H37L18 43H39" stroke="url(#zenGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="41" y="26" fill="#A3E635" font-family="Arial, sans-serif" font-weight="800" font-size="14">2</text>
+</svg>
